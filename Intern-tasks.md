@@ -1,8 +1,8 @@
 See ClickHouse database at http://dash.tabix.io/
 
-URL: http://34.69.72.244:8123
-User: reader
-Password: reader
+URL: http://34.69.72.244:8123     
+User: reader    
+Password: reader    
 
 Example:
 
