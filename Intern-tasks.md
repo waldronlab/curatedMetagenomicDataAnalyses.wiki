@@ -1,4 +1,8 @@
-See Clickhouse database at http://dash.tabix.io/
+See ClickHouse database at http://dash.tabix.io/
+
+URL: http://34.69.72.244:8123
+User: reader
+Password: reader
 
 Example:
 
@@ -7,7 +11,7 @@ SELECT *
 FROM gene_families 
 WHERE feature='UniRef90_A0A174Y6G0';
 ```
-Read-only user "reader" with password "reader" that you can share with folks if you like (or is it "default" and "default_password"?). The gene family table is loaded--11 Billion rows, 136GB compressed.
+The gene family table is loaded--11 Billion rows, 136GB compressed.
 
 Tasks:
 
